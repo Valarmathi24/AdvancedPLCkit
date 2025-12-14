@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced PLC HMI Training Kit | Hytech Didactics</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="hero-section" id="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="main-heading">
+                        Advanced PLC Training Kit
+                        <span class="highlight">Industrial Grade</span>
+                    </h1>
+                    <p class="hero-subtitle">Next-Gen PLC & HMI Training Solution</p>
+                </div>
+                <div class="hero-image">
+                    <img src="assets/img.png" alt="Advanced PLC System" class="robot-img">
+                </div>
+            </div>
+        </header>
+
+        <!-- Audio Section -->
+        <section class="audio-section" id="audio">
+            <div class="audio-container">
+                <h3 class="audio-title">Advanced PLC Presentation</h3>
+                <p class="audio-subtitle">Discover the cutting-edge features of our Industrial PLC Training System</p>
+                
+                <div class="audio-player">
+                    <audio id="projectAudio" preload="metadata">
+                        <source src="assets/audio.mp4" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-controls">
+                        <button id="playBtn" class="play-btn">
+                            <span class="play-icon">▶</span>
+                            <span class="pause-icon" style="display: none;">⏸</span>
+                        </button>
+                        <div class="audio-progress">
+                            <span id="currentTime">0:00</span>
+                            <div class="progress-bar">
+                                <div id="progress" class="progress"></div>
+                            </div>
+                            <span id="duration">0:00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content Section -->
+        <section class="content-section" id="content">
+            <div class="content-grid">
+                <div class="content-card">
+                    <h2>Industrial Design</h2>
+                    <p>Ergonomically designed with castor wheels and powder coated mild steel structure. Includes monitor mounting stand and connector-based wiring for easy understanding and operation.</p>
+                </div>
+                <div class="content-card highlight-card">
+                    <h2>Advanced PLCs</h2>
+                    <ul>
+                        <li>Siemens S7-1500 PLC</li>
+                        <li>Mitsubishi iQR Series</li>
+                        <li>Real-time industrial components</li>
+                        <li>Safety-focused I/O modules</li>
+                        <li>Flexible patch cord connections</li>
+                    </ul>
+                </div>
+                <div class="content-card">
+                    <h2>Modular Integration</h2>
+                    <p>Separate Field and PLC connection modules enable integration of external automation components. Participants can create custom workstations combining PLC, HMI, and various modules.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
